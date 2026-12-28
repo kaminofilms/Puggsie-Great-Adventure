@@ -1,0 +1,9 @@
+* text=auto
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.sh text eol=lf
+*.glb binary
+*.ogg binary
+*.png binary
+*.jpg binary
+*.ttf binary
