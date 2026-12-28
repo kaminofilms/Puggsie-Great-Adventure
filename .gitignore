@@ -1,0 +1,17 @@
+.godot/
+.import/
+android/build/
+export_credentials.cfg
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.apk
+*.aab
+*.pck
+.env
+.env.*
+local.properties
+.DS_Store
+Thumbs.db
